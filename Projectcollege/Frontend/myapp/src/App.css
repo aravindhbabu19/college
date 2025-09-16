@@ -1,0 +1,293 @@
+*{
+  box-sizing: border-box;
+ }
+ body,html{
+  margin: 0;
+  width: 100%;
+  overflow-x: clip;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+ }
+.home-div{
+    background-image: url('./Background/medi.jpg');
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    opacity: 0.9;
+}
+.home-para{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 1000;
+    text-align: center;
+    width: 100%;
+}
+.home-para2{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 1000;
+    text-align: center;
+    width: 100%;
+}
+.home-head{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+    width: 100%;
+    text-align: center;
+    font-size: 52px;
+}
+.home-button{
+    background-color: aquamarine;
+    border: solid 1px aquamarine;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+.home-div1{
+    background-color: rgb(237, 236, 236);
+}
+.home-img{
+   text-align: center;
+   
+}
+.home-para1{
+text-align: center;
+}
+.home-head1{
+text-align: center;
+}
+.home-head5{
+    font-family: 'Times New Roman', Times, serif;
+}
+.home-para5{
+    font-family: 'Times New Roman', Times, serif;
+}
+.home-button1{
+    background-color: aquamarine;
+    border: solid 1px aquamarine;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+.home-div2{
+    background-image: url('./Background/medi.jpg');
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+}
+.home-head3{
+    font-family: 'Times New Roman', Times, serif;
+}
+.home-para3{
+    font-family: 'Times New Roman', Times, serif;
+}
+.footer-para{
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.footer-col{
+    font-family: 'Times New Roman', Times, serif;
+}
+.footer-hr{
+    width: 77%;
+}
+.footer-hr1{
+    width: 85%;
+}
+.footer-footer{
+    background-image: url('./Background/background7.jpg');
+    height: 100%;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.footer-row{
+    color: #ffffff;
+}
+.patient-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  
+}
+.testimonial-wrapper {
+  overflow: hidden;
+  background: #f9f9f9;
+  padding: 20px 0;
+}
+
+.testimonial-track {
+  display: flex;
+  gap: 40px;
+  animation: scroll 10s linear;
+}
+
+.testimonial {
+  min-width: 250px;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  height: 220px;
+}
+
+.testimonial1 {
+  min-width: 250px;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  height: 200px;
+}
+.testimonial2 {
+  min-width: 1267px;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  height: 200px;
+}
+.testimonial img {
+  width: 60px;
+  height: 60px;
+}
+
+/* @keyframes scroll {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+} */
+.para{
+    width: 100%;
+}
+.contact-div{
+    background-image: url('./Background/background3.jpg');
+    height: 100%;
+    width: 100%;
+    padding: 150px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.contact-icon{
+    font-size: 30px;
+}
+.contact-h1{
+    font-family: 'Times New Roman', Times, serif;
+}
+.contact-form {
+    font-family: 'Times New Roman', Times, serif;
+}
+.form-label{
+    font-weight: bold;
+}
+.contact-map{
+    height: 380px;
+    width: 100%;
+}
+.para{
+    width: 100%;
+}
+.para1{
+    font-size: 20px;
+}
+.courses-div{
+    background-image: url('./Background/background2.jpg');
+    background-position: bottom;
+    height: 100%;
+    width: 100%;
+    padding: 150px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.courses-row{
+  min-width: 100%;
+  background: rgb(230, 228, 228);
+  padding: 15px;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  height: 100%;
+}
+.courses-div1{
+    font-family: 'Times New Roman', Times, serif;
+}
+.courses-img{
+    height: 100%;
+    width: 50%;
+    border-radius: 10px;
+}
+.courses-img1{
+    border-radius: 10px;
+}
+.courses-h{
+    width: 100%;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #000000;
+}
+.courses-h1{
+    width: 100%;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #000000;
+}
+.faculty-div{
+    background-image: url('./Background/background8.jpg');
+    height: 100%;
+    width: 100%;
+    padding: 150px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.courses-h2{
+    width: 100%;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #ffffff;
+}
+.patient-img1 {
+  width: 100%;
+  height: 50%;
+  border-radius: 10px;
+}
+.testimonial3{
+  min-width: 100%;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  height: 100%;
+}
+.faculty-h{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.faculty-h1{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.faculty-found{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 22px;
+}
+.faculty-found1{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+.faculty-found2{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.faculty-h3{
+    text-decoration: underline;
+    text-underline-position: under;
+    color: rgb(0, 0, 0);
+}
